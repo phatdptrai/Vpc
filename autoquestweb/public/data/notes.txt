@@ -1,0 +1,3 @@
+- Chỉ chạy tối đa 10 token/list
+- Không tắt trình duyệt khi Quest đang chạy, nếu tắt sẽ bị mất tiến trình tạm thời.
+- Lỗi 403 (260000) nếu bị, thì chỉ cần f5 lại (nếu vẫn bị xin vui lòng chờ fix)
